@@ -1,7 +1,6 @@
 // Q.Write a program which accept input from user and return Factorial of that Number  using Recursive approch.
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -22,6 +21,7 @@ int  Factorial(int iNo)
 }
 
 
+
 int main()
 {
    int iValue=0, iRet=0;
@@ -35,3 +35,4 @@ int main()
 
 	return 0;
 }
+
