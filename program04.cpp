@@ -8,7 +8,7 @@ void Factors_Of_Number(int iNo)
 {
 	 static int iCnt=1;
 
-	if(iCnt <= iNo/2)
+	if(iCnt <= iNo/2) 
 	{
 		if(iNo % iCnt == 0)
 		{
