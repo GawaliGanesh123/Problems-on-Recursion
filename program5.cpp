@@ -1,9 +1,6 @@
 // Q.Write a program which accept input from user and Display Even Factors of that Number  using Recursive approch.
 
 
-
-
-
 #include<iostream>
 using namespace std;
 
@@ -37,3 +34,4 @@ int main()
 
 	return 0;
 }
+
