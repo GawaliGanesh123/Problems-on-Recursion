@@ -12,7 +12,7 @@ void Display(int iNo)
 
 	  Display(iNo);
 	}
-}
+} 
 
 int main()
 {
