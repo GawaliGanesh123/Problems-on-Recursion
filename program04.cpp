@@ -1,8 +1,6 @@
 // Q.Write a program which accept input from user and Display  Factors of that Number  using Recursive approch.
 
 
-
-
 #include<iostream>
 using namespace std;
 
@@ -23,7 +21,6 @@ void Factors_Of_Number(int iNo)
 
 }
 
-
 int main()
 {
    int iValue=0;
@@ -36,3 +33,4 @@ int main()
 
 	return 0;
 }
+
