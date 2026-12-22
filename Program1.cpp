@@ -1,7 +1,6 @@
 #include<iostream>
 using namespace std;
 
-
 void Display(int iNo)
 {
 	static int iCnt=1;
@@ -15,7 +14,6 @@ void Display(int iNo)
 	}
 }
 
-
 int main()
 {
 	
@@ -28,3 +26,5 @@ int main()
 
 	return 0;
 }
+
+
