@@ -3,7 +3,7 @@
 
 
 #include<iostream>
-using namespace std;
+using namespace std; 
 
 int Summation_Of_Digits(int iNo)
 {
