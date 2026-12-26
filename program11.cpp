@@ -1,7 +1,6 @@
 // Q.Write a program which accept input from user and Count Odd Digits  from that number using Recursive approch.
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -39,3 +38,4 @@ int main()
 
 	return 0;
 }
+
