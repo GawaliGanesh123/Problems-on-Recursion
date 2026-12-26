@@ -3,7 +3,7 @@
 
 
 #include<iostream>
-using namespace std;
+using namespace std; 
 
 int Addition_Till_Number(int iNo)
 {
