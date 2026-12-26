@@ -3,7 +3,7 @@
 
 
 #include<iostream>
-using namespace std;
+using namespace std; 
 
 void Odd_Factors_Of_Number(int iNo)
 {
