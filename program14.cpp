@@ -1,7 +1,6 @@
 // Q.Write a program which accept input from user and display Addition of factors of that number  using recursive approch. 
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -38,3 +37,4 @@ int main()
 
 	return 0;
 }
+
