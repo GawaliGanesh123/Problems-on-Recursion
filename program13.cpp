@@ -1,7 +1,6 @@
 //  Q.Write a program which accept input from user and display Smallest Digit from  that number using recursive approch.
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -39,3 +38,4 @@ int main()
 
 	return 0;
 }
+
