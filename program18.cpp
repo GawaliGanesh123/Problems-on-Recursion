@@ -1,8 +1,6 @@
 // Q. Accept String From user and count White Spaces from  that string using Recursive Approch.
 
 
-
-
 #include<iostream>
 using namespace std;
 
@@ -40,3 +38,4 @@ int main()
 
 	return 0;
 }
+
