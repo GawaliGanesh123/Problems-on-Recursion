@@ -1,6 +1,6 @@
 // Q. Accept String From user and count Capital Letters from  that string using Recursive Approch.
 
-
+ 
 #include<iostream>
 using namespace std;
 
