@@ -1,7 +1,6 @@
 // Q. Accept N Numbers from user and Count Even Numbers from that Numbers using Recursive Approch.
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -58,3 +57,5 @@ int main()
 
 	return 0;
 }
+
+
