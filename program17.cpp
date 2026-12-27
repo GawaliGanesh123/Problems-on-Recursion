@@ -1,9 +1,6 @@
 // Q. Accept String From user and count Small Letters from  that string using Recursive Approch.
 
 
-
-
-
 #include<iostream>
 using namespace std;
 
@@ -41,3 +38,5 @@ int main()
 
 	return 0;
 }
+
+
