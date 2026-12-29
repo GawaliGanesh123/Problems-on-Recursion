@@ -5,7 +5,6 @@
 #include<iostream>
 using namespace std;
 
-
 int Count_Odd(int Arr[], int iSize)
 {
 	static int i=0;
@@ -59,3 +58,4 @@ int main()
 
 	return 0;
 }
+
