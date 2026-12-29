@@ -1,10 +1,8 @@
 // Q. Accept N Numbers from user and Return Addition of all numbers using Recursive Approch.
 
 
-
 #include<iostream>
 using namespace std;
-
 
 int Addition(int Arr[], int iSize)
 {
@@ -56,3 +54,4 @@ int main()
 
 	return 0;
 }
+
