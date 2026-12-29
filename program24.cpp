@@ -1,7 +1,6 @@
 // Q. Accept N Numbers from user and Return Average of all numbers using Recursive Approch.
 
 
-
 #include<iostream>
 using namespace std;
 
@@ -56,3 +55,4 @@ int main()
 
 	return 0;
 }
+
